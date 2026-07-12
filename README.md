@@ -1,6 +1,6 @@
 # Infrastructure Monitoring System
 
-A Java-based console application that simulates an Infrastructure Monitoring System for managing and monitoring multiple servers. The application allows users to add, monitor, search, remove, and generate reports for servers while tracking CPU, memory, disk usage, and server health.
+This project is a Java-based console application that I developed to simulate an Infrastructure Monitoring System. It allows users to manage multiple servers, monitor their resource usage, check server health, and generate monitoring reports. The project helped me understand how basic infrastructure monitoring works in real-world IT environments.
 
 ---
 
@@ -11,10 +11,9 @@ A Java-based console application that simulates an Infrastructure Monitoring Sys
 - View all available servers
 - Search a server by name
 - Remove a server
-- Display Infrastructure Dashboard
-- Show server health status (Healthy, Warning, Critical)
+- Display an Infrastructure Dashboard
+- Check server health (Healthy, Warning, Critical)
 - Generate monitoring reports in a text file
-- Exception handling for file operations
 
 ---
 
@@ -31,7 +30,7 @@ A Java-based console application that simulates an Infrastructure Monitoring Sys
 
 ## Project Structure
 
-```
+```text
 InfrastructureMonitoringSystem
 │
 ├── src
@@ -48,7 +47,6 @@ InfrastructureMonitoringSystem
 
 ## Menu Options
 
-```
 1. Add Server
 2. Monitor All Servers
 3. View All Servers
@@ -57,13 +55,12 @@ InfrastructureMonitoringSystem
 6. Dashboard
 7. Generate Report
 8. Exit
-```
 
 ---
 
 ## Dashboard
 
-The dashboard displays:
+The dashboard provides a quick summary of the infrastructure, including:
 
 - Total Servers
 - Servers UP
@@ -79,9 +76,9 @@ The dashboard displays:
 
 ## Report Generation
 
-The application generates a monitoring report in:
+The application generates a report named:
 
-```
+```text
 reports/monitoring_report.txt
 ```
 
@@ -92,34 +89,34 @@ The report contains:
 - CPU Usage
 - Memory Usage
 - Disk Usage
-- Status
-- Health
+- Server Status
+- Health Status
 
 ---
 
-## Learning Outcomes
+## What I Learned
 
-This project demonstrates:
+While developing this project, I learned:
 
-- Java Fundamentals
-- Object-Oriented Programming
-- Collections Framework
-- File Handling
-- Exception Handling
-- Console-based Application Development
-- Basic Infrastructure Monitoring Concepts
+- Applying Object-Oriented Programming concepts in Java
+- Managing multiple objects using ArrayList
+- Using Scanner for menu-driven applications
+- Working with Java File Handling to generate reports
+- Implementing health monitoring logic using conditions
+- Building a complete console-based Java application
 
 ---
 
-## Future Enhancements
+## Future Improvements
+
+In the future, I would like to add:
 
 - Real-time server monitoring
-- Multi-threaded monitoring
-- Network connectivity check (Ping)
-- Log management
-- Email alerts
+- Ping-based server availability check
 - Database integration
-- GUI using JavaFX or Swing
+- Email alerts for critical servers
+- Graphical User Interface (GUI)
+- Multi-threaded monitoring
 
 ---
 
